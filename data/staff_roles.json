@@ -1,0 +1,12 @@
+{
+  "_comment": "covers_per_staff = how many covers/hour one person in this role can handle. min_on_shift = minimum headcount whenever open. station groups kitchen roles.",
+  "roles": [
+    { "name": "Chef",        "station": "kitchen", "covers_per_staff": 25,  "min_on_shift": 1 },
+    { "name": "Grill Cook",  "station": "grill",   "covers_per_staff": 40,  "min_on_shift": 1 },
+    { "name": "Cold/Prep",   "station": "cold",    "covers_per_staff": 50,  "min_on_shift": 1 },
+    { "name": "Server",      "station": "front",   "covers_per_staff": 18,  "min_on_shift": 2 },
+    { "name": "Host",        "station": "front",   "covers_per_staff": 80,  "min_on_shift": 1 },
+    { "name": "Dishwasher",  "station": "back",    "covers_per_staff": 60,  "min_on_shift": 1 },
+    { "name": "Manager",     "station": "front",   "covers_per_staff": 999, "min_on_shift": 1 }
+  ]
+}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/*.png
+outputs/*.csv
+outputs/model_state.json
+.DS_Store

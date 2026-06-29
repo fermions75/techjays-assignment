@@ -1,0 +1,22 @@
+{
+  "_comment": "shelf_life_days = how long it lasts before spoiling. lead_time_days = days between ordering and delivery. safety_stock_days = buffer days of demand to keep on hand. unit = kg unless noted.",
+  "ingredients": [
+    { "name": "flour",      "unit": "kg", "shelf_life_days": 180, "lead_time_days": 3, "safety_stock_days": 2, "supplier": "DryGoods Co" },
+    { "name": "pasta",      "unit": "kg", "shelf_life_days": 365, "lead_time_days": 3, "safety_stock_days": 3, "supplier": "DryGoods Co" },
+    { "name": "tomato",     "unit": "kg", "shelf_life_days": 5,   "lead_time_days": 1, "safety_stock_days": 1, "supplier": "FreshFarm" },
+    { "name": "mozzarella", "unit": "kg", "shelf_life_days": 7,   "lead_time_days": 2, "safety_stock_days": 1, "supplier": "DairyDirect" },
+    { "name": "basil",      "unit": "kg", "shelf_life_days": 3,   "lead_time_days": 1, "safety_stock_days": 1, "supplier": "FreshFarm" },
+    { "name": "beef",       "unit": "kg", "shelf_life_days": 3,   "lead_time_days": 2, "safety_stock_days": 1, "supplier": "MeatWorks" },
+    { "name": "onion",      "unit": "kg", "shelf_life_days": 30,  "lead_time_days": 2, "safety_stock_days": 2, "supplier": "FreshFarm" },
+    { "name": "lettuce",    "unit": "kg", "shelf_life_days": 4,   "lead_time_days": 1, "safety_stock_days": 1, "supplier": "FreshFarm" },
+    { "name": "chicken",    "unit": "kg", "shelf_life_days": 3,   "lead_time_days": 2, "safety_stock_days": 1, "supplier": "MeatWorks" },
+    { "name": "parmesan",   "unit": "kg", "shelf_life_days": 60,  "lead_time_days": 3, "safety_stock_days": 2, "supplier": "DairyDirect" },
+    { "name": "crouton",    "unit": "kg", "shelf_life_days": 30,  "lead_time_days": 3, "safety_stock_days": 2, "supplier": "DryGoods Co" },
+    { "name": "salmon",     "unit": "kg", "shelf_life_days": 2,   "lead_time_days": 2, "safety_stock_days": 1, "supplier": "OceanCatch" },
+    { "name": "lemon",      "unit": "kg", "shelf_life_days": 14,  "lead_time_days": 2, "safety_stock_days": 1, "supplier": "FreshFarm" },
+    { "name": "potato",     "unit": "kg", "shelf_life_days": 30,  "lead_time_days": 2, "safety_stock_days": 2, "supplier": "FreshFarm" },
+    { "name": "mascarpone", "unit": "kg", "shelf_life_days": 10,  "lead_time_days": 2, "safety_stock_days": 1, "supplier": "DairyDirect" },
+    { "name": "coffee",     "unit": "kg", "shelf_life_days": 200, "lead_time_days": 3, "safety_stock_days": 3, "supplier": "DryGoods Co" },
+    { "name": "egg",        "unit": "kg", "shelf_life_days": 21,  "lead_time_days": 2, "safety_stock_days": 2, "supplier": "FreshFarm" }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "_comment": "mix_share = expected number of this dish ordered per cover. recipe = quantity (kg/units) per dish. station = where it is prepared.",
+  "dishes": [
+    {
+      "name": "Margherita Pizza",
+      "station": "oven",
+      "mix_share": 0.30,
+      "recipe": { "flour": 0.25, "tomato": 0.15, "mozzarella": 0.12, "basil": 0.01 }
+    },
+    {
+      "name": "Pasta Bolognese",
+      "station": "stove",
+      "mix_share": 0.25,
+      "recipe": { "pasta": 0.15, "tomato": 0.10, "beef": 0.12, "onion": 0.03 }
+    },
+    {
+      "name": "Caesar Salad",
+      "station": "cold",
+      "mix_share": 0.20,
+      "recipe": { "lettuce": 0.12, "chicken": 0.08, "parmesan": 0.03, "crouton": 0.02 }
+    },
+    {
+      "name": "Grilled Salmon",
+      "station": "grill",
+      "mix_share": 0.15,
+      "recipe": { "salmon": 0.20, "lemon": 0.02, "potato": 0.15 }
+    },
+    {
+      "name": "Tiramisu",
+      "station": "cold",
+      "mix_share": 0.20,
+      "recipe": { "mascarpone": 0.08, "coffee": 0.02, "egg": 0.05 }
+    }
+  ]
+}
